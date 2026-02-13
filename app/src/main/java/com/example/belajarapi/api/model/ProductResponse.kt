@@ -1,0 +1,5 @@
+package com.example.belajarapi.api.model
+
+data class ProductResponse (
+    val products: List<Product>
+)
